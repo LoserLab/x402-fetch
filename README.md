@@ -1,5 +1,7 @@
 # x402-fetch
 
+> *Archived. The Abstract chain shut down on December 15, 2026, so this tool no longer works. Kept here for reference.*
+
 <p align="center">
   <img src="social/card.png" alt="x402-fetch" width="100%">
 </p>
